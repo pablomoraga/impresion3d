@@ -34,4 +34,4 @@ Mis recursos de robótica en eXeLearning están en mi [perfil de GitHub](https:/
 
 ## 📄 Licencia
 
-© Juan Pablo Moraga Romero. Los diseños se publican con licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es), salvo que la carpeta de un diseño indique otra. Los diseños basados en trabajos de otras personas citan el original y respetan su licencia.
+© Juan Pablo Moraga Romero. Los diseños se publican con licencia [Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es), salvo que la carpeta de un diseño indique otra. Los diseños basados en trabajos de otras personas citan el original y respetan su licencia.
